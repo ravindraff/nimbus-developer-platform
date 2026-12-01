@@ -1,0 +1,17 @@
+
+{
+  "name": "nimbus-developer-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Enterprise Developer Platform - Capstone Project",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @nimbus/developer-portal",
+    "build:web": "npm run build --workspace @nimbus/developer-portal",
+    "test:web": "npm run test --workspace @nimbus/developer-portal"
+  }
+}
